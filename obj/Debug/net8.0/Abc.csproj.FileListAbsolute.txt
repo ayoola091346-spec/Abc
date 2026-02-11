@@ -1,0 +1,4 @@
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.AssemblyInfoInputs.cache
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.AssemblyInfo.cs
+C:\Users\mudat\OneDrive\Desktop\Abc\obj\Debug\net8.0\Abc.csproj.CoreCompileInputs.cache
